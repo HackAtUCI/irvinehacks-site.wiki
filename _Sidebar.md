@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/HackAtUCI/irvinehacks-site/wiki/)
 - Frontend
-    - Structure
+    - [Structure](https://github.com/HackAtUCI/irvinehacks-site/wiki/frontend/structure)
     - Sanity
     - Next.js App Router
     - `getUserIdentity`
