@@ -4,8 +4,7 @@
 - Frontend
     - [Structure](https://github.com/HackAtUCI/irvinehacks-site/wiki/Structure)
     - [Sanity](https://github.com/HackAtUCI/irvinehacks-site/wiki/Sanity)
-    - [Next.js App Router](https://github.com/HackAtUCI/irvinehacks-site/wiki/Next.js+App+Router)
-    - `getUserIdentity`
+    - [getUserIdentity](https://github.com/HackAtUCI/irvinehacks-site/wiki/getUserIdentity)
 - Backend
     - Concepts
     - External Services Used
