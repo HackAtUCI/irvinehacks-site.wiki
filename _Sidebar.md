@@ -6,7 +6,7 @@
     - [Sanity](https://github.com/HackAtUCI/irvinehacks-site/wiki/Sanity)
     - [getUserIdentity](https://github.com/HackAtUCI/irvinehacks-site/wiki/getUserIdentity)
 - Backend
-    - Concepts
+    - [Concepts](https://github.com/HackAtUCI/irvinehacks-site/wiki/Concepts)
     - External Services Used
     - User Authentication Routes
     - User Routes
