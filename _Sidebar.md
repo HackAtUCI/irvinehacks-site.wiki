@@ -1,6 +1,6 @@
 # IrvineHacks Site
 
-- [Home](https://github.com/HackAtUCI/irvinehacks-site/wiki/IrvineHacks-Site)
+- [Home](https://github.com/HackAtUCI/irvinehacks-site/wiki/)
 - Frontend
     - Structure
     - Sanity
