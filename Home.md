@@ -1,1 +1,1 @@
-Welcome to the IrvineHacks website! For directions on how to set up the site locally, please refer to the repository's [README](https://github.com/HackAtUCI/irvinehacks-site/blob/main/README.md).
+Welcome to the IrvineHacks website! For directions on how to set up the site locally, please refer to the repository's [README](https://github.com/HackAtUCI/irvinehacks-site/blob/main/README.md). To learn more about the structure of this web application, please refer to the pages in the sidebar.
