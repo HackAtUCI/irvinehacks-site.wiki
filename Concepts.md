@@ -1,3 +1,7 @@
+# Backend Routes
+
+For a comprehensive list of the FastAPI routes, please refer to the generated [ReDoc API documentation](https://irvinehacks.com/api/redoc) and the [Swagger API documentation](https://irvinehacks.com/api/docs).
+
 # User IDs (UIDs)
 
 A UID, in the context of our site, is a different representation of a user's email. It generally follows the format of the email domain in reverse, followed by the username. For example, the UID for `sder@uci.edu` is `edu.uci.sder`.
