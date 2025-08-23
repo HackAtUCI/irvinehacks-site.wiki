@@ -16,12 +16,18 @@ Some possible remedies for this are:
 
 # Barcode Scanner
 
-This year, we used a barcode scanner to scan barcodes on participants' badges to check them into the hackathon and its workshops. However, on certain devices, especially iPhones, the scanner generally failed to detect barcodes, forcing us to type the numbers of the barcode in manually. This may have been due to the focusing ability of the cameras.
+In IrvineHacks 2024, we used a barcode scanner to scan barcodes on participants' badges to check them into the hackathon and its workshops. However, on certain devices, especially iPhones, the scanner generally failed to detect barcodes, forcing us to type the numbers of the barcode in manually. This may have been due to the focusing ability of the cameras.
+
+In IrvineHacks 2025, we didn't use barcode scanners. Perhaps in the later hackathons, barcode scanners could be revisited.
 
 # Extreme Resource Usage
+
+**Newest update as of 8/23/2025:** We removed the Canvas in [#498](https://github.com/HackAtUCI/irvinehacks-site/pull/498), so this shouldn't be an issue anymore.
 
 On some devices, the fireflies on the home page cause CPU usage to spike. See [#192](https://github.com/HackAtUCI/irvinehacks-site-2024/issues/192) for a more in-depth explanation of the issue.
 
 # Build Errors: Dynamic Server Usage
+
+**Newest update as of 8/23/2025:** We fixed this in [#525](https://github.com/HackAtUCI/irvinehacks-site/pull/525).
 
 When building the frontend application, multiple errors about dynamic server usage appear because Next.js attempts to build pages statically. See [#168](https://github.com/HackAtUCI/irvinehacks-site-2024/issues/168) for a more in-depth explanation of the issue.
