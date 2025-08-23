@@ -1,5 +1,7 @@
 # OSErrors
 
+**Newest update as of 8/23/2025:** This issue seems to have been resolved by upgrading to Python 3.12 in [#565](https://github.com/HackAtUCI/irvinehacks-site/pull/565)
+
 When we receive increased traffic to the site, the site ends up crashing with `OSError: Too Many Open Files`. This is an issue not with our end, but rather an issue with an [Mangum](https://mangum.io/), an adapter for running ASGI (e.g. FastAPI) applications in AWS Lambda.
 
 Redeploying the current deployment resolves the issue temporarily, so as a workaround, we deploy an AWS Lambda function to automatically trigger a redeploy upon seeing an error in our Axiom logs.
